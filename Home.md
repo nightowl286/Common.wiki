@@ -5,3 +5,4 @@ Table Of Contents:
   * [Enum](Enum-Extensions)
   * [Object](Object-Extensions)
   * [ParameterInfo](ParameterInfo-Extensions)
+  * [Optimised Assembly](Optimised-Assembly-Extensions)
