@@ -1,5 +1,3 @@
-# Enum Extensions
-
 The [EnumExtensions](https://github.com/nightowl286/Common/blob/master/src/Common/Extensions/EnumExtensions.cs) class
 contains some static methods (functions), and some extension methods.
 
