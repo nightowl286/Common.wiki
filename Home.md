@@ -6,3 +6,4 @@ Table Of Contents:
   * [Object](Object-Extensions)
   * [ParameterInfo](ParameterInfo-Extensions)
   * [Optimised Assembly](Optimised-Assembly-Extensions)
+  * [Type](Type-Extensions)

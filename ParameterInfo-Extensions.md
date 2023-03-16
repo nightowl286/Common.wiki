@@ -18,7 +18,7 @@ It does this by:
   [DisallowNull](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.codeanalysis.disallownullattribute)
   attribute.
   2. It then checks if the parameter type is a 
-  [nullable](https://learn.microsoft.com/en-us/dotnet/api/system.nullable-1) type.
+  [Nullable<>](https://learn.microsoft.com/en-us/dotnet/api/system.nullable-1) type.
   3. And finally it checks for the existence of the
   [AllowNull](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.codeanalysis.allownullattribute)
   attribute.
