@@ -92,7 +92,8 @@ Type type = typeof(Bar);
 IEnumerable<Type> implementations = type.GetOpenInterfaceImplementations(openInterface);
 
 // Results stored in `implementations`:
-IFoo<int>, IFoo<uint>
+typeof(IFoo<int>);
+typeof(IFoo<uint>);
 ```
 
 #### Remarks
