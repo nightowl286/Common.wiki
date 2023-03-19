@@ -7,3 +7,5 @@ Table Of Contents:
   * [ParameterInfo](ParameterInfo-Extensions)
   * [Optimised Assembly](Optimised-Assembly-Extensions)
   * [Type](Type-Extensions)
+* [Locking](Locking) mechanisms:
+  * [ReferenceKey](ReferenceKey-Locking)
